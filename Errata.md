@@ -21,7 +21,7 @@ And here is the updated `some` function
 function some(predicate, list = []) {
   if (list.length) {
     const [item, ...remaining] = list
-    return predicate(item) ? true : predicate(remaining)
+    return predicate(item) ? true : some(predicate, remaining)
   }
   return false
 }
